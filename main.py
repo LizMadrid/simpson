@@ -53,7 +53,7 @@ if n % 2 == 0:
 
     resultado = (h / 3) * suma
 
-    print("\nSe utilizo Simpson 1/3")
+  
 
 
 else:
